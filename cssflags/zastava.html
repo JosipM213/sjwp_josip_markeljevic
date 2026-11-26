@@ -13,7 +13,6 @@
       height: 600px;
       width: 1300px;
       border: solid white 5px;
-      border-radius: 100px;
       margin: auto auto;
     }
     .p1 {
@@ -24,6 +23,11 @@
     }
     .p3 {
       background-color: yellow;
+      border-bottom-left-radius: 50px;
+      border-bottom-right-radius: 50px;
+      height: 200px;
+      width: auto;
+      border: 0, 0, 10, 0;
     }
     p {
       height: 200px;
@@ -35,10 +39,10 @@
     }
   </style>
   <body>
-    <div>
+    <div border-radius:100px;>
       <p class="p1"></p>
       <p class="p2"></p>
-      <p class="p3"></p>
+      <div class="p3"></div>
     </div>
   </body>
 </html>

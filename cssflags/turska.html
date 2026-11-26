@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    html {
+      background-color: black;
+    }
+    .cr {
+      position: relative;
+      top: 200px;
+      left: 500px;
+      width: 1000px;
+      height: 550px;
+      background-color: red;
+    }
+    .b {
+      position: absolute;
+      top: 125px;
+      left: 200px;
+      background-color: white;
+      border-radius: 50%;
+      height: 300px;
+      width: 300px;
+    }
+    .r {
+      position: absolute;
+      top: 162.5px;
+      left: 280px;
+      background-color: red;
+      border-radius: 50%;
+      height: 230px;
+      width: 230px;
+    }
+    .w1 {
+      width: 150px;
+      height: 150px;
+      background-color: white;
+      clip-path: polygon(
+        50% 0%,
+        61% 35%,
+        98% 35%,
+        68% 57%,
+        79% 91%,
+        50% 70%,
+        21% 91%,
+        32% 57%,
+        2% 35%,
+        39% 35%
+      );
+      transform: rotate(-20deg);
+      position: absolute;
+      top: 190px;
+      left: 450px;
+    }
+  </style>
+  <body>
+    <div class="cr">
+      <div class="b"></div>
+      <div class="r"></div>
+      <div class="w1"></div>
+    </div>
+  </body>
+</html>
