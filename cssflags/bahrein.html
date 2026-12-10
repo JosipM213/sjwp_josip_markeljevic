@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      html {
+        background-color: black;
+      }
+      .b {
+        background-color: white;
+        position: relative;
+        top: 300px;
+        left: 300px;
+        height: 500px;
+        width: 700px;
+      }
+      .c {
+        background-color: red;
+        position: absolute;
+        width: 500px;
+        left: 200px;
+        height: 500px;
+
+        clip-path: polygon(
+          0% 0%,
+          20% 10%,
+          0% 20%,
+          20% 30%,
+          0% 40%,
+          20% 50%,
+          0% 60%,
+          20% 70%,
+          0% 80%,
+          20% 90%,
+          0% 100%,
+          100% 100%,
+          100% 0%
+        );
+      }
+    </style>
+  </head>
+  <body>
+    <div class="b">
+      <div class="c"></div>
+    </div>
+  </body>
+</html>
